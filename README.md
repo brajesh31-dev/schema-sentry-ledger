@@ -62,6 +62,14 @@ The engine validates the original table and then recomputes all diagnostics from
 
 This is an educational sandbox with only finite local specimen choices. No file uploads, arbitrary row text, new schema editor, automatic repair, real inventory, personal information, government records or decision-support system exists.
 
+## Verified hosted source preview
+
+The [live inspection ledger](https://brajesh31-dev.github.io/schema-sentry-ledger/) was verified at the exact [source baseline 9ddd488](https://github.com/brajesh31-dev/schema-sentry-ledger/commit/9ddd4881e4d7cebc075f90f1659e8be217c58dab). [Pages run 52382640810](https://github.com/brajesh31-dev/schema-sentry-ledger/actions/runs/52382640810) and [CodeQL run 52382640767](https://github.com/brajesh31-dev/schema-sentry-ledger/actions/runs/52382640767) passed. The hosted verification includes actual responsive browser journeys with the local fixture. The separately observed public interface was functional; independent comprehensive public HTTP byte and custom-404 auditing remains deferred due to an environment access restriction, not claimed as completed.
+
+Actual visible interaction confirmed the default seven issue entries across six of eight flagged rows, zero header issues. The Duplicate valid ID filter showed only Rows 05 and 06, both A-105, while the global count remained seven. Clearing filters and applying the prescribed Row 04 label/condition correction gave five total, five flagged rows and one of five corrections applied. Undo restored seven issues, six flagged rows and zero corrections. In the drift scenario, five total/three flagged/two header entries changed to 4/3/1 after restoring Condition, then 3/3/0 after removing the unexpected Shelf column. The clean specimen showed zero entries, zero flagged out of four rows and zero header entries.
+
+The recorded security review showed zero open CodeQL, malware, Dependabot and secret-scanning alerts. See [verification and deployment](docs/TESTING.md) for the exact source and scope. Passing this finite invented exercise and hosted checks does not establish real data quality or decision fitness.
+
 ## Inspiration and maintenance
 
 The official [UN Tech Over Hackathon 2026 Challenge 2: Trust, QA and Fitness-for-Purpose](https://untechover-2026-b4d0e3.opensource.unicc.org/track2.html) identifies transparent data-quality assessment, including schema, range, missingness and duplicate topics. This independently authored classroom prototype takes only that broad concept. It uses no UN Data Commons, government/public measurements, APIs, participant work, competition entry, award, sponsorship or institutional affiliation. It does not claim to satisfy the full actual challenge.
