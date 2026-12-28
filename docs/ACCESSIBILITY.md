@@ -1,0 +1,11 @@
+# Accessible inspection and correction
+
+The skip link reaches the ledger heading. Scenario, correction, row status and issue code use labeled native selects. Apply, Undo, Reset, Clear and row selection are ordinary native buttons. Native disabled states communicate no remaining correction or no undo history. A focus-visible outline is provided. Selecting a row restores focus to the corresponding ID button after the table rerenders; the pressed state indicates which row receipt is selected. After the final correction, focus moves to Undo. When Undo reaches its boundary focus moves to Reset.
+
+The visible table is a native table with explicit column headings and table/row/cell semantics. On small screens the rows stack while headings remain visually concealed rather than removed from the accessibility tree; each cell also shows its field name. Codes are written in text rather than using red marks as the single carrier of meaning. Explicit null, absent cell, undeclared expected column and quoted text display differently, so the user can distinguish representation without color. Global totals are numeric and textual, and a polite live region reports updated issue/row counts.
+
+Header findings have their own section; they remain distinct from row marks. The selected detail lists all row-level codes, values and duplicate group members. When no row matches the active filters, an explicit empty message and No selected row replace stale details. The global issue counts remain available; the visible-count note explains the scope. Known correction names describe precisely the invented change. Reset restores the scenario and clears filters and history.
+
+Responsive layouts wrap native controls and stack receipts at narrow widths. Reduced-motion preference disables transitions. The prepared hosted test matrix covers 1280, 768, 390 and 320 CSS pixels in both motion settings, keyboard selection, clearing filters, actual cell/header flags, undo and reset, all known corrections, empty states, malformed-data retry and document overflow.
+
+No exhaustive screen-reader, zoom, forced-colors, contrast or accessibility conformance certification is claimed. Report specific accessibility defects using the fictional fixture and observable behavior, without personal information.
