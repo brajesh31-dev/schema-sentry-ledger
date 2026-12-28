@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An independent fictional data-quality workbench for schema drift, missing values, duplicates, type, ranges and enums.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://brajesh31-dev.github.io/schema-sentry-ledger/">
+<link rel="stylesheet" href="./style.css?v=4d94f2dd9f82">
+<link rel="icon" href="./sentry.svg?v=962bd2dc86f6" type="image/svg+xml">
+<title>Schema Sentry Ledger | Fictional QA proof</title>
+</head>
+<body>
+<a class="skip" href="#ledger-title">Skip to the ledger</a>
+<header class="mast"><span class="seal">S<span>/</span>L</span><span>Inspection folio / QA study</span><span>Specimen series 01</span></header>
+<main>
+<section class="hero">
+<div><p class="kicker">A table is not automatically a trustworthy table</p><h1>Schema<br>Sentry<br><i>Ledger.</i></h1><p>Inspect a small invented artifact catalogue. Locate strict row defects, inspect header drift, try pre-authored fictional corrections and watch the proof totals change.</p></div>
+<img src="./sentry.svg?v=962bd2dc86f6" alt="Original inspector's proof folio with ruled lines, abstract numbered labels and red correction marks">
+</section>
+<p class="note"><strong>Fictional table only.</strong> These checks demonstrate one authored contract, not actual data reliability, certification, policy, security or decision fitness. No data upload or real records.</p>
+<p id="loading" role="status">Opening the local specimen book…</p>
+<section id="load-error" hidden><p>Specimen book unavailable or invalid.</p><button id="retry">Retry</button></section>
+<section id="lab" hidden>
+<div class="bench-head"><div><p class="kicker">01 / choose a specimen</p><h2 id="ledger-title" tabindex="-1">The inspection receipt.</h2></div><label>Practice scenario<select id="scenario"></select></label></div>
+<div class="totals" aria-label="Global validation totals">
+<div><strong id="total">—</strong><span>total issue entries</span></div>
+<div><strong id="row-issues">—</strong><span>row / cell entries</span></div>
+<div><strong id="schema-issues">—</strong><span>header entries</span></div>
+<div><strong id="flagged">—</strong><span>flagged rows</span></div>
+<div><strong id="clear-count">—</strong><span>rows with no row issue</span></div>
+</div>
+<p id="live" role="status" aria-live="polite"></p>
+<section class="repair"><p class="kicker">02 / correction bench</p><h2>Apply a known fictional correction.</h2><p>Each option is a pre-authored change for this specimen only. It is not automatic repair or an inference of the right real value.</p><div class="actions">
+<label>Correction<select id="repair"></select></label><button id="apply">Apply correction</button><button id="undo" class="subtle">Undo</button><button id="reset" class="subtle">Reset scenario</button></div><p id="repair-status"></p><p id="error" role="alert" hidden></p></section>
+<section class="schema"><p class="kicker">03 / header inspection</p><h2>Declared versus expected columns.</h2><div id="headers"></div><div id="schema-notes"></div><p class="small">A missing declared column is one schema-level issue, not a repeated cell error in every row.</p></section>
+<section class="ledger"><div class="bench-head"><div><p class="kicker">04 / inspect cell entries</p><h2>Marked rows.</h2></div><div class="filters"><label>Row status<select id="status"><option value="all">All rows</option><option value="flagged">Flagged</option><option value="clear">No row issue</option></select></label>
+<label>Issue code<select id="code"></select></label><button id="clear-filters" class="subtle">Clear filters</button></div></div>
+<p class="small" id="visible-count"></p><p id="empty" hidden>No rows match these filters.</p><div id="table"></div></section>
+<section class="details"><div><p class="kicker">05 / row trace</p><h2 id="detail-title">Selected row.</h2><div id="detail"></div></div><aside><p class="kicker">06 / issue-code ledger</p><h2>Every entry counted.</h2><div id="codes"></div></aside></section>
+<section class="context"><p class="kicker">07 / scope</p><h2>Validation is not truth.</h2><p>Only this invented schema is checked: required values, strict types, ID format, quantity range, fixed enums, duplicate valid IDs and declared header drift. A clean row or table is not proof that its content is true or fit for any real decision. The <a href="https://untechover-2026-b4d0e3.opensource.unicc.org/track2.html">UN Tech Over Hackathon 2026 Challenge 2</a> provides conceptual inspiration for transparent QA. No UN data, APIs, participant work, affiliation, entry or award.</p></section>
+</section>
+</main>
+<footer>Schema Sentry Ledger · independent fictional QA · no external data, uploads, accounts or storage</footer>
+<script type="module" src="./app.mjs?v=5b679a00c827"></script>
+</body>
+</html>
