@@ -1,0 +1,53 @@
+{
+  "scenarios":[
+    {
+      "id":"mixed","name":"Marked proof · mixed defects",
+      "columns":["id","label","kind","quantity","condition"],
+      "rows":[
+        {"id":"A-101","label":"Ochre tile","kind":"tile","quantity":12,"condition":"ready"},
+        {"id":"A-102","label":"Linen card","kind":"card","quantity":"7","condition":"ready"},
+        {"id":"A-103","label":"Indigo spool","kind":"spool","quantity":0,"condition":"hold"},
+        {"id":"A-104","label":"","kind":"tile","quantity":6,"condition":"archived"},
+        {"id":"A-105","label":"Glass sample","kind":"sample","quantity":3,"condition":"ready"},
+        {"id":"A-105","label":"Amber sample","kind":"sample","quantity":4,"condition":"hold"},
+        {"id":"A-107","label":"Ivory card","kind":"card","quantity":null,"condition":"ready"},
+        {"id":"A-108","label":"Grey spool","kind":"spool","quantity":5,"condition":"hold"}
+      ],
+      "repairs":[
+        {"id":"quantity-text","name":"Row 02 · replace text quantity with 7","changes":[{"row":1,"column":"quantity","value":7}]},
+        {"id":"quantity-range","name":"Row 03 · set invented quantity to 5","changes":[{"row":2,"column":"quantity","value":5}]},
+        {"id":"missing-label","name":"Row 04 · restore invented label and condition","changes":[{"row":3,"column":"label","value":"Ochre tile"},{"row":3,"column":"condition","value":"hold"}]},
+        {"id":"repeat-id","name":"Row 06 · restore distinct ID A-106","changes":[{"row":5,"column":"id","value":"A-106"}]},
+        {"id":"missing-quantity","name":"Row 07 · restore invented quantity 4","changes":[{"row":6,"column":"quantity","value":4}]}
+      ]
+    },
+    {
+      "id":"drift","name":"Changed header · schema drift",
+      "columns":["id","label","kind","quantity","shelf"],
+      "rows":[
+        {"id":"A-201","label":"Copper tile","kind":"tile","quantity":5,"shelf":"S1"},
+        {"id":"A-202","label":"Folded card","kind":"paper","quantity":8,"shelf":"S2"},
+        {"id":"A-203","label":"Moss spool","kind":"spool","quantity":120,"shelf":"S3"},
+        {"id":"T-12","label":"Wax sample","kind":"sample","quantity":7,"shelf":"S4"}
+      ],
+      "repairs":[
+        {"id":"restore-condition","name":"Restore condition column with invented labels","add":{"column":"condition","values":["ready","hold","ready","hold"]}},
+        {"id":"remove-shelf","name":"Remove unexpected fictional shelf column","remove":"shelf"},
+        {"id":"card-kind","name":"Row 02 · replace kind with card","changes":[{"row":1,"column":"kind","value":"card"}]},
+        {"id":"quantity-cap","name":"Row 03 · set invented quantity to 9","changes":[{"row":2,"column":"quantity","value":9}]},
+        {"id":"id-format","name":"Row 04 · restore synthetic ID A-204","changes":[{"row":3,"column":"id","value":"A-204"}]}
+      ]
+    },
+    {
+      "id":"clean","name":"Unmarked proof · clean specimen",
+      "columns":["id","label","kind","quantity","condition"],
+      "rows":[
+        {"id":"A-301","label":"Cobalt tile","kind":"tile","quantity":9,"condition":"ready"},
+        {"id":"A-302","label":"Paper card","kind":"card","quantity":6,"condition":"hold"},
+        {"id":"A-303","label":"Twine spool","kind":"spool","quantity":1,"condition":"ready"},
+        {"id":"A-304","label":"Ceramic sample","kind":"sample","quantity":99,"condition":"hold"}
+      ],
+      "repairs":[]
+    }
+  ]
+}
