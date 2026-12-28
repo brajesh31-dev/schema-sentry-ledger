@@ -1,0 +1,17 @@
+name: Interface issue
+description: Report a reproducible inspection, filter, correction, focus or layout defect.
+title: "[Interface]: "
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Invented scenario and steps
+      description: No real records, datasets or personal information.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result, browser and viewport
+    validations:
+      required: true
