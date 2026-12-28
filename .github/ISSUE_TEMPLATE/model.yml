@@ -1,0 +1,16 @@
+name: Contract discrepancy
+description: Report an incorrect issue location, count or fictional repair.
+title: "[Model]: "
+body:
+  - type: textarea
+    id: expected
+    attributes:
+      label: Invented row, column, expected code or repair
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual issue entries and receipt
+    validations:
+      required: true
