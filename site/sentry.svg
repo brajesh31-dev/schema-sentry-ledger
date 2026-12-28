@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 440" role="img" aria-labelledby="title">
+<title id="title">Abstract proof sheets with red inspector marks</title>
+<g transform="rotate(-7 300 210)"><rect x="124" y="51" width="414" height="330" rx="2" fill="#303948" opacity=".22"/><rect x="116" y="42" width="414" height="330" fill="#dfd7c0" stroke="#9c8d70"/><path d="M144 90h358M144 108h358M144 126h358M144 144h358M144 162h358M144 180h358M144 198h358M144 216h358M144 234h358M144 252h358M144 270h358M144 288h358M144 306h358M144 324h358M144 342h358" stroke="#8b8e86" stroke-width="1" opacity=".68"/></g>
+<g transform="rotate(5 342 217)"><rect x="183" y="66" width="355" height="344" fill="#2b3444" opacity=".2"/><rect x="174" y="57" width="355" height="344" fill="#f6ecd6" stroke="#9c8d70"/>
+<rect x="192" y="75" width="319" height="44" fill="#2e3f53"/><text x="206" y="103" fill="#f5e9cb" font-family="Georgia,serif" font-size="19">INSPECTION / 01</text>
+<path d="M192 130h319M192 164h319M192 198h319M192 232h319M192 266h319M192 300h319M192 334h319M192 368h319M269 130v238M349 130v238M429 130v238" stroke="#9b9c8b" fill="none"/>
+<g fill="#2e3f53" font-family="monospace" font-size="14"><text x="204" y="152">ID</text><text x="279" y="152">KIND</text><text x="359" y="152">QTY</text><text x="438" y="152">FLAG</text><text x="204" y="186">101</text><text x="279" y="186">TILE</text><text x="359" y="186">12</text><text x="204" y="221">102</text><text x="279" y="221">CARD</text><text x="359" y="221">"7"</text><text x="204" y="254">103</text><text x="279" y="254">SPOOL</text><text x="359" y="254">0</text><text x="204" y="288">105</text><text x="204" y="322">105</text></g>
+<g stroke="#ad4332" stroke-width="3" fill="none"><path d="M438 177l9 8 17-18M438 211l18 18m0-18-18 18M438 245l18 18m0-18-18 18"/><ellipse cx="376" cy="217" rx="29" ry="13"/><path d="M194 272h65v60h-65zM259 301h30"/></g>
+</g>
+<g transform="rotate(-13 115 335)"><circle cx="115" cy="335" r="46" fill="#ad4332" opacity=".9"/><circle cx="115" cy="335" r="35" fill="none" stroke="#f1e1c5" stroke-width="1.5"/><path d="M96 335l11 12 25-29" fill="none" stroke="#f1e1c5" stroke-width="4"/></g>
+<path d="M85 25h44m-22-20v42M552 405h43m-21-21v42" stroke="#ad4332" stroke-width="2"/>
+</svg>
